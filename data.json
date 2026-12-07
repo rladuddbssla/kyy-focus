@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-07 02:30",
-  "asOfUtc": "2026-12-07T02:30:02Z",
+  "asOf": "2026-12-07 13:10",
+  "asOfUtc": "2026-12-07T13:10:25Z",
   "source": "DART · 네이버",
   "health": {
     "dart": {
@@ -29,8 +29,8 @@
       "market": "KOSPI",
       "tag": "여성 이너웨어",
       "biz": "여성 이너웨어(속옷) 제조·유통 · 브랜드 비비안/샌디즈",
-      "price": 2830,
-      "changePct": -0.35,
+      "price": 2810,
+      "changePct": -1.06,
       "metrics": {
         "ROE": "-5.9%",
         "PBR": "0.17",
@@ -108,11 +108,11 @@
       "market": "KOSDAQ",
       "tag": "엔터·미디어",
       "biz": "종합 엔터테인먼트·미디어 · 아티스트/공연 IP·AI 쇼비즈니스",
-      "price": 2950,
-      "changePct": -0.67,
+      "price": 2910,
+      "changePct": -2.02,
       "metrics": {
         "ROE": "-3.5%",
-        "PBR": "0.27",
+        "PBR": "0.26",
         "debt": "30%",
         "foreign": "0.91%"
       },
@@ -186,12 +186,12 @@
       "market": "KOSPI",
       "tag": "헬스케어·코스메틱",
       "biz": "AI 기반 헬스케어·코스메틱 · 차바이오텍(차케어스) 편입",
-      "price": 5150,
-      "changePct": 0.39,
+      "price": 5220,
+      "changePct": 1.75,
       "metrics": {
         "ROE": "-9.5%",
-        "PBR": "1.26",
-        "PER": "26.14",
+        "PBR": "1.28",
+        "PER": "26.50",
         "debt": "59%",
         "foreign": "0.27%"
       },
@@ -239,6 +239,12 @@
       ],
       "news": [
         {
+          "date": "2026-12-07",
+          "title": "차AI헬스케어 발행주식 53% 보호예수 풀린다",
+          "url": "https://n.news.naver.com/mnews/article/031/0001081750",
+          "sum": "관련 뉴스. 실제 실적·공시로 이어지는지 확인 필요."
+        },
+        {
           "date": "2026-09-02",
           "title": "차AI헬스케어 \"제이준, '브랜드 대상' 10년연속 1위\"",
           "url": "https://n.news.naver.com/mnews/article/003/0014163231",
@@ -259,12 +265,12 @@
       "market": "KOSDAQ",
       "tag": "AI·빅데이터",
       "biz": "AI·빅데이터 데이터 솔루션/컨설팅(B2B·공공) · 스테이블코인 결제 진출",
-      "price": 975,
-      "changePct": 1.04,
+      "price": 969,
+      "changePct": 0.41,
       "metrics": {
         "ROE": "9.4%",
-        "PBR": "1.70",
-        "PER": "121.88",
+        "PBR": "1.69",
+        "PER": "121.13",
         "debt": "62%",
         "foreign": "0.65%"
       },
@@ -356,12 +362,12 @@
       "market": "KOSDAQ",
       "tag": "IT·클라우드",
       "biz": "IT 솔루션·클라우드 인프라 공급 · 시스템 통합(SI)",
-      "price": 2605,
-      "changePct": 2.16,
+      "price": 2730,
+      "changePct": 7.06,
       "metrics": {
         "ROE": "4.8%",
-        "PBR": "0.28",
-        "PER": "1.50",
+        "PBR": "0.29",
+        "PER": "1.57",
         "debt": "34%",
         "foreign": "0.78%"
       },
