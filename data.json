@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23 02:15",
-  "asOfUtc": "2026-12-23T02:15:41Z",
+  "asOf": "2026-12-23 08:51",
+  "asOfUtc": "2026-12-23T08:51:46Z",
   "source": "DART · 네이버",
   "health": {
     "dart": {
@@ -29,8 +29,8 @@
       "market": "KOSPI",
       "tag": "여성 이너웨어",
       "biz": "여성 이너웨어(속옷) 제조·유통 · 브랜드 비비안/샌디즈",
-      "price": 2780,
-      "changePct": -1.94,
+      "price": 2795,
+      "changePct": -1.41,
       "metrics": {
         "ROE": "-5.9%",
         "PBR": "0.17",
@@ -204,12 +204,12 @@
       "market": "KOSPI",
       "tag": "헬스케어·코스메틱",
       "biz": "AI 기반 헬스케어·코스메틱 · 차바이오텍(차케어스) 편입",
-      "price": 4455,
-      "changePct": -0.11,
+      "price": 4270,
+      "changePct": -4.26,
       "metrics": {
         "ROE": "-9.5%",
-        "PBR": "1.09",
-        "PER": "22.61",
+        "PBR": "1.05",
+        "PER": "21.68",
         "debt": "59%",
         "foreign": "0.38%"
       },
@@ -289,12 +289,12 @@
       "market": "KOSDAQ",
       "tag": "AI·빅데이터",
       "biz": "AI·빅데이터 데이터 솔루션/컨설팅(B2B·공공) · 스테이블코인 결제 진출",
-      "price": 933,
-      "changePct": -1.37,
+      "price": 920,
+      "changePct": -2.75,
       "metrics": {
         "ROE": "9.4%",
-        "PBR": "1.62",
-        "PER": "116.63",
+        "PBR": "1.60",
+        "PER": "115.00",
         "debt": "62%",
         "foreign": "1.61%"
       },
@@ -386,12 +386,12 @@
       "market": "KOSDAQ",
       "tag": "IT·클라우드",
       "biz": "IT 솔루션·클라우드 인프라 공급 · 시스템 통합(SI)",
-      "price": 2755,
-      "changePct": -0.18,
+      "price": 2745,
+      "changePct": -0.54,
       "metrics": {
         "ROE": "4.8%",
-        "PBR": "0.30",
-        "PER": "1.59",
+        "PBR": "0.29",
+        "PER": "1.58",
         "debt": "34%",
         "foreign": "0.81%"
       },
