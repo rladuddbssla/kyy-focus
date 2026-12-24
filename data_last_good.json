@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-23 21:55",
-  "asOfUtc": "2026-12-23T21:55:40Z",
+  "asOf": "2026-12-24 02:33",
+  "asOfUtc": "2026-12-24T02:33:47Z",
   "source": "DART · 네이버",
   "health": {
     "dart": {
@@ -29,8 +29,8 @@
       "market": "KOSPI",
       "tag": "여성 이너웨어",
       "biz": "여성 이너웨어(속옷) 제조·유통 · 브랜드 비비안/샌디즈",
-      "price": 2795,
-      "changePct": -1.41,
+      "price": 2775,
+      "changePct": -0.72,
       "metrics": {
         "ROE": "-5.9%",
         "PBR": "0.17",
@@ -108,13 +108,13 @@
       "market": "KOSDAQ",
       "tag": "엔터·미디어",
       "biz": "종합 엔터테인먼트·미디어 · 아티스트/공연 IP·AI 쇼비즈니스",
-      "price": 6200,
-      "changePct": 1.97,
+      "price": 7180,
+      "changePct": 15.81,
       "metrics": {
         "ROE": "-3.5%",
-        "PBR": "0.56",
+        "PBR": "0.65",
         "debt": "30%",
-        "foreign": "0.20%"
+        "foreign": "0.26%"
       },
       "fin": [
         {
@@ -204,12 +204,12 @@
       "market": "KOSPI",
       "tag": "헬스케어·코스메틱",
       "biz": "AI 기반 헬스케어·코스메틱 · 차바이오텍(차케어스) 편입",
-      "price": 4315,
-      "changePct": -3.25,
+      "price": 4415,
+      "changePct": 4.74,
       "metrics": {
         "ROE": "-9.5%",
-        "PBR": "1.06",
-        "PER": "21.90",
+        "PBR": "1.08",
+        "PER": "22.41",
         "debt": "59%",
         "foreign": "0.38%"
       },
@@ -289,14 +289,14 @@
       "market": "KOSDAQ",
       "tag": "AI·빅데이터",
       "biz": "AI·빅데이터 데이터 솔루션/컨설팅(B2B·공공) · 스테이블코인 결제 진출",
-      "price": 930,
-      "changePct": -1.69,
+      "price": 881,
+      "changePct": -5.17,
       "metrics": {
         "ROE": "9.4%",
-        "PBR": "1.62",
-        "PER": "116.25",
+        "PBR": "1.53",
+        "PER": "110.13",
         "debt": "62%",
-        "foreign": "1.61%"
+        "foreign": "1.55%"
       },
       "fin": [
         {
@@ -386,14 +386,14 @@
       "market": "KOSDAQ",
       "tag": "IT·클라우드",
       "biz": "IT 솔루션·클라우드 인프라 공급 · 시스템 통합(SI)",
-      "price": 2760,
+      "price": 2755,
       "changePct": 0.0,
       "metrics": {
         "ROE": "4.8%",
         "PBR": "0.30",
         "PER": "1.59",
         "debt": "34%",
-        "foreign": "0.81%"
+        "foreign": "0.80%"
       },
       "fin": [
         {
